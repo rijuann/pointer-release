@@ -1,0 +1,59 @@
+{
+  "version": "5.0.25",
+  "channel": "stable",
+  "release_date": "2026-12-09",
+  "download_url": "https://raw.githubusercontent.com/rijuann/pointer-release/main/MouseShare-Setup.msi?v=5.0.25",
+  "sha256": "4153729b75a4ea36fafb80fbff2c5f1b720329c5bc0067a86ec8d53327521c32",
+  "sig_alg": "ed25519",
+  "signature": "itncq4BF3VDngYNtUY7Kyd+DSRIrUjDl5T+B133QRh0Zf3Se/HP30Xu33uuu6AwayHBxIkmq8hKujE1RzDEpDw==",
+  "release_notes": "MouseShare v5.0.25 — LAN/Hotspot Mouse Leap, Extended Display Canvas Fit & Auto Navbar Adaptation, Clean PC Exit, & WAN Remote Desktop Fixes",
+  "mandatory": false,
+  "platforms": {
+    "windows_x64": {
+      "format": "msi",
+      "sha256": "4153729b75a4ea36fafb80fbff2c5f1b720329c5bc0067a86ec8d53327521c32",
+      "size_bytes": 5951488,
+      "download_url": "https://raw.githubusercontent.com/rijuann/pointer-release/main/MouseShare-Setup.msi?v=5.0.25",
+      "sig_alg": "ed25519",
+      "signature": "itncq4BF3VDngYNtUY7Kyd+DSRIrUjDl5T+B133QRh0Zf3Se/HP30Xu33uuu6AwayHBxIkmq8hKujE1RzDEpDw=="
+    },
+    "windows_x64_exe": {
+      "format": "exe",
+      "sha256": "0db7c099061215dd7942e92c4d474bbc36aac35a820cab7f6d724ec6e4609659",
+      "size_bytes": 6076566,
+      "download_url": "https://raw.githubusercontent.com/rijuann/pointer-release/main/MouseShare-Setup.exe?v=5.0.25",
+      "sig_alg": "ed25519",
+      "signature": "8pzERDenhKO7cw/oNbZtU7+VCQ3V+GdJpzdeztwTjSnTejxuc36jup0TU/ZOHNT9QX1haUhrdUaEAWNl9d6BAA=="
+    },
+    "android_arm64": {
+      "format": "apk",
+      "version": "5.0.25",
+      "version_code": 2115,
+      "sha256": "681cf984f664490a54d9de015f3d07536120eab5c9c929049ae2de31e63e7d6d",
+      "size_bytes": 20251487,
+      "download_url": "https://raw.githubusercontent.com/rijuann/pointer-release/main/MouseShare-Android.apk?v=5.0.25",
+      "sig_alg": "ed25519",
+      "signature": "iD34zxDevkDAOLg2iIh8aevnKZaYgYNuWGLZA/NRMPaivWOV4x2BuhHhFtMMFH6TJGp1j087Ie5AlJ6ex+cQCw=="
+    },
+    "android_arm64_apk": {
+      "format": "apk",
+      "version": "5.0.25",
+      "version_code": 2115,
+      "sha256": "681cf984f664490a54d9de015f3d07536120eab5c9c929049ae2de31e63e7d6d",
+      "size_bytes": 20251487,
+      "download_url": "https://raw.githubusercontent.com/rijuann/pointer-release/main/MouseShare-Android.apk?v=5.0.25",
+      "sig_alg": "ed25519",
+      "signature": "iD34zxDevkDAOLg2iIh8aevnKZaYgYNuWGLZA/NRMPaivWOV4x2BuhHhFtMMFH6TJGp1j087Ie5AlJ6ex+cQCw=="
+    },
+    "android_apk": {
+      "format": "apk",
+      "version": "5.0.25",
+      "version_code": 2115,
+      "sha256": "681cf984f664490a54d9de015f3d07536120eab5c9c929049ae2de31e63e7d6d",
+      "size_bytes": 20251487,
+      "download_url": "https://raw.githubusercontent.com/rijuann/pointer-release/main/MouseShare-Android.apk?v=5.0.25",
+      "sig_alg": "ed25519",
+      "signature": "iD34zxDevkDAOLg2iIh8aevnKZaYgYNuWGLZA/NRMPaivWOV4x2BuhHhFtMMFH6TJGp1j087Ie5AlJ6ex+cQCw=="
+    }
+  }
+}
